@@ -8,6 +8,28 @@ I've spent 12+ years building mobile apps. Since 2023 I've led engineering teams
 
 ---
 
+## Selected portfolio
+
+### [RunReady](https://github.com/coding-pole/runready) · iPhone prototype
+
+I’m building RunReady to answer a question I often face as a runner. Should I stick to today’s plan, take it easy or rest? The app compares Apple Health data with the runner’s usual patterns and explains its recommendation on the device. I built it with SwiftUI, HealthKit and Apple Foundation Models. Health data stays on the iPhone.
+
+[View prototype screenshots](https://github.com/coding-pole/runready#screenshots-from-the-prototype)
+
+### [Dopasuj CV](https://dopasuj.cv/) · Web app
+
+I built a tool that compares a CV with a job posting, highlights gaps and suggests edits. Each proposed addition links back to its source so the applicant can check it before exporting a PDF. I also implemented passwordless sign-in and one-time payments.
+
+### eBay · iOS via Tooploox · 2022–2026
+
+I took [Shop the Look](https://innovation.ebayinc.com/stories/introducing-shop-the-look-ebay-curating-personalized-outfits-with-ai/) from prototype to production on iOS in the US and UK. Shoppers could tap individual pieces in AI-curated outfits to find similar items. I also built the live auction experience with real-time video using SwiftUI, AVFoundation and WebSockets.
+
+I worked on a contextual shopping assistant, on-device item recognition, AR and price suggestions for sellers. I also built a shared workflow for coding agents and helped roll it out across the iOS and Android teams.
+
+### Royal Caribbean · iOS via Tooploox · 2018–2020
+
+I helped split a monolithic iOS app into modules while a team of 50+ engineers continued shipping features. I built shared libraries for networking, persistence, event logging, analytics and feature flags.
+
 ## 🛠 What I'm building
 
 ### [cp-agentic-harness](https://github.com/coding-pole/cp-agentic-harness)
@@ -24,8 +46,6 @@ A gated, resumable **agentic SDLC harness**. It takes one change from an idea, t
 | --- | --- |
 | **Tooploox** — Head of Mobile *(2026–now)* | I lead the iOS and Android team: hiring, mentoring, career paths, compensation, staffing and technical direction. I also run a cross-department **AI Engineering upskilling** initiative. |
 | **Tooploox** — Mobile Delivery Lead, Head of iOS *(2023–2026)* | I owned delivery and quality of mobile projects, plus budgets and staffing. I brought the iOS and Android teams together into one Mobile team, which helped the company adopt **Kotlin Multiplatform**. |
-| **eBay** *(via Tooploox, 2022–2026)* | I built the **AI agent workflow** (rules, skills, workflows) for the mobile engineers and helped roll it out on iOS and Android. I worked on on-device item recognition, price suggestions and an AR flow for sellers, a contextual shopping assistant, and **real-time live auctions** with video streaming. |
-| **Royal Caribbean** *(via Tooploox, 2018–2020)* | I helped **modularize a monolithic iOS app** that 50+ engineers worked on. I built shared libraries for networking, persistence, event logging, analytics and feature flags. |
 | **Nomtek** — iOS Developer *(2014–2018)* | I built and maintained client iOS apps, chose their architecture, ran client workshops and wrote estimates. |
 | **Little Paw Studio** — indie game dev *(2013–2014)* | I shipped two mobile games, *Blocky Numbers* and *Airborne*, in Unity/C#. I handled design, code, art and marketing myself. |
 
